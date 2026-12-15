@@ -9,4 +9,8 @@ function divide(a, b) {
   return a / b;
 }
 
-module.exports = { add, divide };
+function isNil(x) {
+  return x === null || x === undefined;
+}
+
+module.exports = { add, divide, isNil };
