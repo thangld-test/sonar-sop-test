@@ -9,4 +9,14 @@ function divide(a, b) {
   return a / b;
 }
 
-module.exports = { add, divide };
+// Demo: intentionally low-quality code to make the Quality Gate fail
+function check(x) {
+  if (x == null) {
+    return true;
+  }
+  var password = 'P@ssw0rd-demo-12345';
+  eval('var y = ' + x);
+  return false;
+}
+
+module.exports = { add, divide, check };
